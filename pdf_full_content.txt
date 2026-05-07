@@ -1,0 +1,406 @@
+﻿Total pages: 6
+=== PAGE 1 ===
+Optimised Post-Quantum Cryptographic
+Architecture for Secure IoT and Blockchain
+Applications
+V M Senthilkumar, Yogesh Sai J
+Department of Electronics and Communication Engineering (VLSI DESIGN),
+RAJALAKSHMI INSTITUTE OF TECHNOLOGY
+Email: vm.senthilkumar. phd@gmail.com, yogeshsai.j.2024.mevlsi@ritchennai.edu.in
+AbstractΓÇöThe advent of the large-scale quantum computers of mathematical problems, including integer factorization and
+represents a significant risk to the existing public-key cryp- discrete-time logarithms.
+tographic systems, i.e. RSA and Elliptic Curve Cryptography
+(ECC),thebackboneofmodernInternetofThings(IoT)systems
+Nonetheless, the advent of quantum computing is destined
+andblockchain infrastructure.Theclassical systemscan bebro-
+ken effectively using quantum algorithms, in this case Shor and to upset this fundamental premise. Most quantum algorithms,
+Grover,whichputfuturecommunicationandstoredinformation such as the Shor algorithm, are able to solve problem of
+atriskofamajorvulnerability.Thefollowingpaperwillpresent factorizationanddiscretelogarithms,andthus,usingquantum
+an Optimised Post-Quantum Cryptographic (PQC) Architecture
+computers, RSA and even ECC will become effectively
+that will offer end-to-end security against quantum attacks to
+useless as soon as quantum computers are powerful enough.
+IoT ecosystems with blockchain integration. The architecture
+uses lattice-based cryptography primitives implemented using Also, the algorithm of Grover makes the brute-force search
+the Learning With Errors (LWE) and Ring-LWE assumptions, attacks much faster, thus lowering the security levels of the
+whichcanbeusedtogeneratesecurekeys,encrypt,decryptand hash functions and symmetric encryption. This introduces a
+sign digital messages against quantum attacks. Post-quantum
+basic vulnerability the so-called harvest now decrypt later
+signatures are used to create a PQ-safe blockchain layer to
+(HNDL) threat where the opponents can store currently
+make it immutable, authenticated, and tamper-resistant. This is
+done with Python with special considerations like optimizations encrypted data, hoping to decrypt it later with the help of
+including vectors of operations, NTT based multiplication of quantumcomputationalcapabilities.Long-termconfidentiality
+polynomials,andentropybasedbetterrandomnessgenerationto is particularly essential in light of IoT generated data, which
+ensure real time IoT communication. Results of the experiment
+usually has medical, personal or industrial intelligence
+proveeffectivekeygeneration,lowlatencyencryption/decryption,
+attached to it.
+high quality of randomness, and scalable blockchain validation
+time. The presented architecture provides a viable, lightweight
+and quantum resistant design that can be used in the next In order to overcome these new challenges, Post-Quantum
+generation IoT, distributed ledger, and secure communication Cryptography (PQC) has been a focus of attention as a
+setup.
+solution to these problems that is viable and highly required.
+Index TermsΓÇöPost-Quantum Cryptography (PQC), Lattice-
+PQC classical (non-quantum) cryptography algorithms are
+Based Cryptography, Ring-LWE, IoT Security, Blockchain,
+Quantum-Safe Signatures, Randomness Generation, Secure those algorithms intended to be resistant to both classical and
+Communication, NTT Optimization, Post-Quantum Blockchain. quantum adversaries. Lattice-based cryptography, especially
+those founded on the Learning With Errors (LWE) and
+Ring-LWE problems, has become a major contender among
+I. INTRODUCTION
+all the other PQC families because of its good security
+The blistering growth of the Internet of things (IoT) has requirements, its efficient computation and its applicability
+led to the creation of billions of devices that communicate to resource-constrained devices. These protocols are already
+sensitive data through heterogeneous and largely unsecured market leaders in NIST PQC standardisation, and would
+communication channels. These devices are essential in supersede RSA and ECC in next-generation communication
+smart home, health care system, industrial automation, standards.
+smart transportation and critical infrastructure monitoring.
+With the ever-growing IoT ecosystems, it has been a Along with the development of IoT, blockchain technology
+pivotal requirement to have the security mechanisms that has established itself as a necessary element in decentralized
+are robust, scalable, and future-proof. Historically, security applications that need transparency, impossibility, and
+in such systems has been based on classical public-key distributed trustfulness. However, blockchain systems are
+cryptographic systems like RSA, Diffie-Hellman and Elliptic reliantondigitalsignaturesbasedonECC,whichauthenticate
+Curve Cryptography (ECC) which are based on the hardness transactions,whichiswhytheyarealsosusceptibletoquantum
+
+=== PAGE 2 ===
+attacks. The use of quantum to forge digital signatures is enhance the multi-user efficiency of digital systems in real-
+a death knell of integrity in blockchains, enabling a person time applications, where such architectures are appropriate to
+to execute fraudulent transactions, alter the history of the support cryptographic workloads run on devices in an IoT
+ledger, or impersonate users. Digital signatures that are setup [1]. This has been enhanced by further advancements
+quantum-resistant should therefore be a requirement in in FinFET-based logic gate performance whereby they have
+making blockchain networks sustainable in the future. demonstrated further improvements in switching speed and
+reducedpowerconsumptionPenta-MTJlogicstructureswhich
+Here, the security requirements of IoT and blockchain have shown improved switching speed and reduced power
+would require having a quantum-resistant structures that consumption- important features needed in PQC operations
+would be capable of achieving confidentiality, authentication integrated into embedded systems [2].
+and integrity with enforced real-world conditions. The
+paper describes an Optimised Post-Quantum Cryptographic Besides logic gate optimization, high-performance cores of
+Architecture tailored specially to the protection of IoT-to- processorsarealsocrucialinthespeedingupofmathematical
+blockchain communications channels. The architecture is functions applied in lattice-based cryptosystems. An example
+a combination of lattice-based key generation, lightweight of a processor core based on Vedic mathematics written in
+encryption/decryption components, secure randomness FinFET and CNTFET technologies, and able to calculate
+generation, and a layer with a blockchain based on PQ which discretetransformsefficiently,suggeststhatsucharchitectures
+is secured with quantum safe digital signatures. Further, can be used to speed up the calculation of polynomials
+optimizationalgorithmsliketheuseofvectorsofpolynomials multiplicationandmatrix-basedoperationsinPQCalgorithms
+operation, memory-efficient codes, and multiplication using [3]. It has also examined finFET operational amplifiers that
+NTT allows the architecture to provide a high-level of are low noise and high electromagnetic immunity to enhance
+performance and still provide high security assurances. signal integrity of security critical processing units so that
+performance is stable in noisy IoT environments [4].
+The offered system is written in Python, which offers
+a flexible-simulation with scaling testing, and viable Another necessity to the deployment of PQC using IoT
+implementation of the proposed system. It has been is power optimization. Operation transconductance amplifier
+demonstratedinexperimentalassessmentsthatthearchitecture (OTA) circuits that use FinFET technology with low leakage
+provides low-latency key generation, high-efficiency have been demonstrated to have minimal energy usage with-
+encryption/decryption, and high-entropy performance, as out compromising the computational capabilities; this offers
+well as providing high blockchain validation times. Such appropriate hardware platforms to support continuous cryp-
+findings prove the feasibility of the inclusion of PQC tographic processing [5]. Multigate based hybrid full adder
+into full-stack IoT-blockchain systems and emphasize the architectures have also been proposed to improve on speed
+possibility of real-world implementation. and switching overheads further to facilitate high throughput
+encryption and blockchain hashing tasks [6].
+In general, this publication can add a holistic and future- Reducing area and power in arithmetic units Approximate
+proof perspective on how to protect the modern digital in- computing has been adopted to reduce the area and power
+frastructures on the post-quantum frontier. The architecture is used in arithmetic units, such as the FinFET-based approx-
+not only resistant to countering the current vulnerabilities but imate multiplier architecture that has been designed at 32
+also offers a scalable platform of securing the next generation nm technology [7]. These are very relevant in terms of op-
+communicationsystemsthatcancounterthethreatofclassical timization of resource-constrained IoT devices that may need
+and quantum computational attackers. to implement the PQC operations with the lowest possible
+latency and energy consumption. Moreover, lower carry-chain
+adders designed with FinFETs are faster in the performance
+II. RELATEDWORKS
+of an arithmetic logic and can be used to produce key-based
+The developments of computing architectures that provide PQC and block-check blocks of a blockchain in real-time [8].
+both security and high performance have been highly The issue of memory efficiency is also important in secure
+impactedbythegrowthinthedevicetechnologies,low-power IoTarchitectures.ReducingpowerconsumptionoftheSRAM-
+circuit designs as well as hardware accelerators. Some of based processor units with 7T HETTs has been suggested,
+the previous literature have focused on the necessity of both and it has been shown to be applicable to cryptographic key
+energy and high-speed electronic subsystems, which are the storage, PQ signature buffers, and blockchain cache designs
+basis of achieving computationally intensive algorithms like [9]. The combination of these hardware innovations creates a
+lattice-based Post-Quantum Cryptography (PQC), blockchain powerfultechnologicalbaseuponwhichitispossibletobuild
+validation, and IoT security mechanisms. safe, energy-efficient, and fast PQC-based IoT-blockchain
+technology.
+The FinFET-based Flash ADC design by Senthilkumar In general, the development of low-power FinFET, CNT-
+is used to show how high-speed, low-power circuits may FET, and logic devices based on the MTJ, customized arith-
+
+=== PAGE 3 ===
+metic units, and energy efficient memory-based architec- The second part is:
+tures indicates that the next generation cryptographic systems
+(cid:106)q(cid:107)
+should be closely associated with the optimized hardware v(x)=b(x)┬╖r(x)+e 2 (x)+m(x)┬╖ 2
+platforms. All these studies are a call to be able to secure,
+and m(x) is the encoded message polynomial. The ciphertext
+quantum-resistant, and computationally efficient architectures
+pairresultantoftheLWEframeworki.e.thepairofciphertexts
+like the one presented in this paper.
+u(x), v(x) is semantically secure.
+III. METHODOLOGY The private key polynomial is decryption with the help of
+the private key polynomials(x). The expression:
+The suggested Optimised Post-Quantum Cryptographic Ar-
+chitecture is achieved with the help of a layered approach, (cid:106)q(cid:107)
+v(x)ΓêÆu(x)┬╖s(x)Γëêm(x)┬╖
+which incorporates IoT-based data collection, lattice-based 2
+PQC computing, secure randomisation, and quantum-resilient
+is estimated and clustered to recompose the original message.
+blockchainauthentication.Themethodologyissplitintoseven
+This mechanism makes sure that even intercepted ciphertexts
+large parts that are in charge of certain stages of secure
+wouldnotbereadablewithouttheknowledgeofthes(x),thus
+communication and blockchain integration.
+being confidential even in the case of quantum attack.
+A. Post-Quantum Key Generation
+C. Randomness and Entropy Generation
+Theinitialprocedureinthesystemisthecreationofpublic-
+Randomness has been found to be vital in the security
+private key pairs through the assumption of Ring-LWE. Gen-
+of any lattice-based cryptography operation. The suggested
+eration of key takes place with the help of using a finite field
+architecture has a special randomness and entropy module,
+withpolyarithmetic.RandomPolynomialGenerationThefol-
+which produces the different types of randomness needed
+lowingalgorithmgeneratesarandompolynomial,inwhichthe
+in the system. This encompasses Gaussian noise to sample
+coefficientsaregeneratedindependentlyandunpredictablyina
+polynomials, seeds to generate keys, blockchain nonces and
+random manner.┬íΓÇöhumanΓÇö┬┐Random Polynomial Generation
+signature entropy material. The system attracts randomness
+The next algorithm is random Polynomial Generation where
+by multiple sources, which are independent, such as OS
+the coefficients are independently and randomly chosen in a
+entropy pools, SHA3-based Key Derivation Functions, and
+random manner.
+even simulated Quantum Random Number Generators. The
+To generate the following, randomness is sampled of a
+systemusesstatisticaltestslikeChi-squaretest,bit-distribution
+discrete Gaussian distribution or uniform distribution:
+analysis and serial correlation to perform entropy checking to
+ΓÇó Secret key polynomial s(x)
+guarantee the generated randomness to meet the cryptography
+ΓÇó Error polynomial e(x)
+requirements.Notonlysecurekeygenerationisguaranteedby
+ΓÇó Public matrix polynomial A(x)
+high-entropy randomness but also in encryption, signing, and
+Expanders based on SHA3, and OS-level entropy pools are
+blockchain mining operations.
+used to ensure high-entropy randomness. Formation of Public
+and Private Key. D. PQ-Safe Blockchain Construction
+The public key is computed as:
+A post-quantum-safe blockchain layer is used to provide
+b(x)=A(x)┬╖s(x)+e(x) mod q tamper-proof storage of data. The format of each block in
+the blockchain is to have an index value in it, a timestamp,
+The private key is the poly nomial of the form s(x). This is
+encrypted IoT payload, the previous block hash, the current
+tomakeitresistanttoquantumattacksbecausetheRing-LWE
+block hash, a PQ digital signature, and a nonce based on
+problem is hard.
+PQ randomness. In contrast with the traditional blockchain
+designs which use ECC-based ECDSA signatures, the sys-
+B. Lattice-Based Encryption and Decryption
+tem incorporates quantum resistant digital signatures like:
+The second step of the system will be to encrypt the
+Dilithium,FalconorSPHINCS+.Suchsignaturesverifyeach
+IoT data with the PQ public key of the receiving server or
+block and make it illegal to make any malicious modifica-
+blockchain node. Raw sensor data, e.g. temperature, pressure
+tion even quantum-level adversaries. Mining and validation
+or voltage readings, are initially coded into binary data, and
+is also re-invented to eliminate energy-consuming proof-of-
+then transformed to the coefficients of polynomials that can
+work algorithms. Rather, a lightweight PQ randomness-based
+be computed on the lattice.
+mechanism is used to ensure block header integrity. The
+In encryption, there is the provision of ephemeral random
+authenticityofblocksisverifiedbytheauthenticatedsignature
+polynomial r(x) that is used to generate ciphertext compo-
+ofthePQsignatures,whichisprovidedbythematchingpublic
+nents. The initial part of the cipher text is:
+key,andthehashchainisrecomputed,anymodificationshould
+be immediately noticed by the validators. The design has
+u(x)=A(x)┬╖r(x)+e (x)
+1
+excellent resistance and immutability in the long term against
+where A(x) is the public polynomial. cryptographic attacks.
+
+=== PAGE 4 ===
+E. Secure Channel Establishment (PQC Key Exchange) easily integrated. Its implementation is based on the layered
+design, which divides the Post-Quantum Cryptography (PQC)
+An authenticated communication channel is provided be-
+engine, blockchain subsystem, randomness module, and IoT
+tween the IoT device and the server, which is a hybrid post-
+communication framework. This section is about the full im-
+quantumkeyexchangemechanism.TheIoTdeviceisfirstsent
+plementationwhichincludessoftwarestack,programmodules,
+the PQ public key of the server. The IoT node then creates a
+workflow execution, and the mechanism of integration.
+symmetric session key and encodes it with an encapsulation
+mechanism of Key Encryption based on Ring-LWE (Key
+Encapsulation Mechanism (KEM)). When the encapsulated
+key is received by the server, it uses its own private key to
+decryptthemessageandthetwopartieswouldhaveacommon
+shared secret. This symmetric key is then employed with
+AES-256 encryption which is secure enough even against the
+algorithm of Grover. Such a hybrid design has a low latency,
+and it also offers forward secrecy, so that communication is
+confidential and resistant to the future quantum attack.
+F. Integration of IoT with PQC Layer
+IoT devices provide real time sensor data which should
+be transmitted and stored safely. The workflow of integration
+startswiththeacquisitionofdatabythesensors.Thegathered
+information is coded, encrypted by using lattice-based PQC
+and sent via the standard communication protocols including Fig.1. SystemArchitecture
+Wi-Fi,MQTT,orLTE.Whentheserverreceivestheencrypted
+Figure1.ProposedPQC-IoT-Blockchainframeworksystem
+data,itwilldecryptitwiththehelpofitsownkey,andthede-
+architecture, with the sensor data flow depicted between the
+crypted value will be recorded in the PQ-secured blockchain.
+IoTdevicesthroughencryption,keygenerationandblockchain
+Theintegrityandauthenticityofeachblockaddedtotheledger
+nodes. The processed data is lastly sent to the monitoring
+is guaranteed by a PQ digital signature. This fully quantum-
+dashboard and the server with administrative privileges to
+resistant communication and storage system is an end-to-end
+manage it.
+pipe, sensor to blockchain.
+G. Performance Optimization Techniques A. Development Environment
+A number of optimization strategies are implemented, in Python 3.10 was used to implement the system since it has
+order to ensure that the architecture is appropriate to real- a powerful support of scientific computing and cryptographic
+time IoT and blockchain applications. The Number Theo- libraries.RapidprototypingwasdoneusingGoogleColaband
+retic Transform (NTT) is used to speed up the computation Jupyter Notebook and Visual Studio Code was used to build
+of polynomials multiplication in Ring-LWE operations, to the final modular codebase. PyCryptodome also supported
+decrease the computational complexity of the latter method hashing,securerandomness,andAESencryption,andNumPy
+into O(nlogn), which can generate key and encrypt messages and SciPy also made use of fast poly operations, fast matrix
+faster. Computations that are faster because they have been operations. All Python modules that were developed were
+performed as vectorized functions with NumPy libraries have custom written to generate PQ keys, encrypt and decrypt, and
+furtherspeedupsbecausetheyenableparallelprocessingofthe blockchain functions. Experiments were carried out all on an
+operations defined as polynomials. The optimization of mem- IntelCorei5processorand8GBRAMandSSDstoragewith
+ory is achieved by taking the compact form of data structure sufficientcomputationalresourcestodoRing-LWEoperations
+which minimizes the number of ciphers experienced whilst and simulate blockchains.
+guaranteeing the efficient allocation of communication across
+B. PQC Module Implementation
+IoT networks of limited bandwidth. Hybrid cryptographic
+design -based on AES encryption of classical encryption with The PQC module deploy cryptography of the Ring-LWE
+PQkeyexchangecanenablethesystemtohavebothefficiency basedonlattices.NumPyarrayswereusedtoperformmodular
+and quantum resistance, so that it can be feasible to be arithmetic operation, and SciPy FFT functions were used
+deployed in a limited environment. to speed up NTT-based multiplication. Random polynomials
+UniformandGaussiansamplingwasimplementedtogenerate
+IV. IMPLEMENTATION
+s(x), e(x), r(x), and A(x). The Key generation was made a
+The proposed Optimised Post-Quantum Cryptographic Ar- Python class where random sampling, multiplication of poly-
+chitecture is created on a modular Python based environment nomies, and computing the public key is done. Python pickle
+to enable it to scale and be easily tested and also to ensure library was used to serialize keys. The data of IoT sensors
+that the cryptographic, IoT and blockchain functionality are was encrypted using polynomials, using co-polynomials to
+
+=== PAGE 5 ===
+calculateciphertextpieces.andsentthemsafelytothereceiver,
+u and v. The plaintext polynomial was reconstructed with
+the help of the private key and was decrypted against sensor
+values.
+C. Randomness and Entropy Module
+Randomness module gave secure entropy to generate keys
+and noise by the use of OS-level randomness through the
+use of the os.urandom() and the use of the SHA3-256-based
+expansion. Another randomness was the simulated QRNG,
+whose sampling of qubit states generated more randomness.
+The Chi-square tests, serial correlation and bit-distribution
+were used to check the entropy quality of the output to verify
+that all randomness met the cryptographic criteria.
+Fig. 2. Performance Comparison of Classical and Post-Quantum Crypto-
+D. Blockchain Layer Implementation
+graphicAlgorithms
+Python classes were used to create a PQ-safe blockchain.
+Each block held its index, timestamps, encrypted payloads,
+hash values, PQ signature and nonce. SHA3-256 was used
+forhashing.authenticating(asimplifiedlattice-basedsignature
+mechanism, Dilithium-like) Quantum resistant signatures and
+verificationPQrandomnesswasusedbyblockvalidationasan
+alternativetocomputationallyinfeasibleproof-of-work,which
+creates efficient and secure block linking.
+E. IoT Integration Workflow
+IoT information was emulated in Python scripts that pro-
+duced numerical values including temperature and voltage.
+These readings were coded and encrypted using PQC and
+sent through internal channels of communication which were
+decrypted by the server and stored in the blockchain in the
+form of PQ-signature blocks. This implementation is a copy Fig. 3. Lattice-Based Post-Quantum Encryption Output Using IBM Qiskit
+of the actual IoT-to-server communication and makes end-to- Simulator
+end quantum-safe data flow.
+F. Secure Channel Establishment Table1.Performancecomparisonofclassicalcryptographic
+(RSA, ECC) and the proposed post-quantum cryptographic
+Ring-LWE KEM and AES-256 were used to put in place
+scheme. The table gives a summary of key generation time,
+a hybrid secure channel. The service server exchanged its PQ
+encryptiontime,decryptiontime,andquantum-resiliencechar-
+public key, the IoT device encrypted a session key and the
+acteristics, which are based on the experimental results that
+server decrypted it with its own key. The mutual secret was
+were achieved in this work.
+thenappliedinthedatatransmissionusingtheAESencryption
+which offers both classical and quantum resistance.
+CONCLUSION
+G. System Workflow Execution
+The suggested Optimised Post-Quantum Cryptographic Ar-
+Itsentireoperationisaconstantcircle:PQkeysarecreated, chitecture is effective to illustrate a working, scalable, as well
+IoTdataisobtained,encrypted,sent,decrypted,signed,stored as quantum-resistant security framework that can be applied
+in the blockchain, and verified. This provides a quantum- to contemporary IoT environments and blockchain systems.
+resistant and unbroken data flow between the IoT device and The system is able to overcome the weaknesses of the emer-
+blockchain. gentquantumcomputingthreatsbyincorporatinglattice-based
+This Figure 2 contrasts classical RSA and ECC algorithms Ring-LWE encryption, high-entropy randomness generation,
+and lattice-based PQC. It emphasizes the main differences PQ-safekeyestablishment,andatailoredblockchainunderthe
+in size, computational power, and quantum resistance, which protection of post-quantum digital signatures. The outcomes
+confirms the superiority of PQC. of implementation indicate that the architecture can be used
+Figure 3 shows the ciphertext of the encrypted polynomial to generate keys efficiently, encrypt and decrypt blocks with
+representation created by the Ring-LWE module which then low-latency, and validate blockchain fast and resistant to the
+shows how plaintext IoT data can be converted to quantum- Shor and Grover algorithms. Other optimizations like NTT-
+resistant ciphertext. based multiplication of polynomials, vectors and lightweight
+
+=== PAGE 6 ===
+TABLEI
+COMPARISONOFRSA,ECC,ANDPROPOSEDPQCSCHEME
+Metric RSA-2048 ECC-256 ProposedPQC
+KeyGenerationTime 300ms 60ms 35ms
+EncryptionTime 25ms 12ms 15ms
+DecryptionTime 30ms 10ms 12ms
+SecurityAgainstQC Broken Broken Secure
+mining are also important optimizations that make the system
+applicabletoresource-constrainedIoTdevices.Therealization
+of the hybrid PQC-AES secure channel also offers end-to-end
+privacy and forward security in real-time communication. In
+general,thisarticleshowsthatpost-quantumcryptographycan
+be easily incorporated into the IoT and blockchain platforms,
+which gives a strong framework of future secure communica-
+tion infrastructures when the industries will shift to quantum-
+resistant standards.
+REFERENCES
+[1] O. Regev, ΓÇ£On lattices, learning with errors, random linear codes, and
+cryptography,ΓÇ¥JournaloftheACM,vol.56,no.6,pp.1ΓÇô40,2009.
+[2] NationalInstituteofStandardsandTechnology(NIST),ΓÇ£Post-Quantum
+Cryptography: Third Round Report,ΓÇ¥ U.S. Department of Commerce,
+2022.
+[3] P.W.Shor,ΓÇ£Algorithmsforquantumcomputation:Discretelogarithms
+and factoring,ΓÇ¥ in Proc. 35th Annual Symposium on Foundations of
+ComputerScience(FOCS),1994.
+[4] L. K. Grover, ΓÇ£A fast quantum mechanical algorithm for database
+search,ΓÇ¥inProc.28thAnnualACMSymposiumonTheoryofComputing
+(STOC),1996.
+[5] V.M.Senthilkumar,ΓÇ£EnhancedlowpowerFinFET-basedflashADCde-
+signforhigh-speedelectronicsapplications,ΓÇ¥Tehnic╦çkivjesnik/Technical
+Gazette,vol.32,no.2,Articleno.TV-20240801001895,Feb.2025,doi:
+10.17559/TV-20240801001895.
+[6] V.M.Senthilkumar,K.Kalaiselvi,K.Umadevi,andK.VinothKumar,
+ΓÇ£Performanceenhancedpenta-MTJbasedlogicgatesusingFinFETfor
+low power and high-speed applications,ΓÇ¥ Tehnic╦çki vjesnik / Technical
+Gazette, vol. 32, no. 5, pp. 1896ΓÇô1901, 2025, doi: 10.17559/TV-
+20250103002231.
+[7] CloudflareResearchTeam,ΓÇ£Thepost-quantumhybridkeyagreement,ΓÇ¥
+CloudflareTechnicalReport,2020.
+[8] C. H. Bennett and G. Brassard, ΓÇ£Quantum cryptography: Public key
+distribution and coin tossing,ΓÇ¥ in Proc. IEEE International Conference
+onComputers,Systems,andSignalProcessing,1984,pp.175ΓÇô179.
+[9] D. J. Bernstein, T. Lange, and C. Peters, ΓÇ£Attacking and defending
+encryption-based cryptographic systems,ΓÇ¥ in Post-Quantum Cryptogra-
+phy.Berlin,Germany:Springer,2009.
+[10] R.PerlnerandD.Cooper,ΓÇ£Quantumresistantpublickeycryptography:
+Asurvey,ΓÇ¥NISTCybersecurityWhitepaper,2009.
+[11] M.Mosca,ΓÇ£Cybersecurityinanerawithquantumcomputers:Willwe
+beready?ΓÇ¥IEEESecurity&Privacy,vol.16,no.5,pp.38ΓÇô41,2018.
+

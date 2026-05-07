@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "qber": 0.0,
+  "derived_key_hex": "6a0953dc80e5b2077d32fc887fdfc9f7efad32b8ddde92898fb9609a35252929",
+  "block": {
+    "index": 1,
+    "timestamp": "2025-11-12T06:54:00.926949Z",
+    "transactions": [
+      {
+        "device_id": "iot_device_1",
+        "timestamp": "2025-11-12T06:54:00.926531Z",
+        "enc_scheme": "XOR-HMAC-SHA256",
+        "ciphertext_hex": "1e6c3eacbad78a294b03d0e00ab2f3c4d68302",
+        "hmac": "e6142e3f593dc55168f985757b65151ed2a7252c3b4f06b39dd94be7ebeaf111"
+      },
+      {
+        "device_id": "iot_device_2",
+        "timestamp": "2025-11-12T06:54:00.926792Z",
+        "enc_scheme": "XOR-HMAC-SHA256",
+        "ciphertext_hex": "1e6c3eacbad784294d07d0e00ab2f3c2df830b",
+        "hmac": "376f856b134f5fd53d123e934cf43357794d8214de40be229c41f1c1d37d40bd"
+      }
+    ],
+    "prev_hash": "53a064395ff7244f03ce47a353ef4577d766f120b5f9f8ecd5b49bb52c93fb39",
+    "nonce": 0,
+    "hash": "a7a34bfd89e8d5d2bc77710b1d40b8448b0e05c25addc5edb91d9bf69e1eacd7"
+  },
+  "raw": {
+    "num_qubits": 256,
+    "sift_len": 119,
+    "sampled_positions_count": 23,
+    "eve_actions_count": 0
+  }
+}

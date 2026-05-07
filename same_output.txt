@@ -1,0 +1,61 @@
+================================================================================
+POST-QUANTUM CRYPTOGRAPHIC ARCHITECTURE FOR IoT & BLOCKCHAIN
+================================================================================
+
+[1] QUANTUM KEY DISTRIBUTION (BB84 Protocol)
+--------------------------------------------------------------------------------
+Alice's bits:   [1 0 0 0 1 0 1 0 1 1 0 0 0 0 1 0]
+Alice's bases:  [1 0 0 1 0 0 1 0 1 0 1 0 0 0 1 1]
+Bob's bases:    [1 0 1 0 0 0 1 1 0 1 1 1 1 1 0 1]
+Bob's results:  [1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 1, 1, 0, 1, 0]
+Shared key:     [1, 0, 1, 0, 1, 0, 0]
+Key length:     7 bits
+
+[2] LATTICE-BASED ENCRYPTION (NTRU-like)
+--------------------------------------------------------------------------------
+Original message:  [1, 0, 1, 1, 0, 0, 1, 0]
+Ciphertext:        [  6 254   6 248   2 247 249   9]...
+Decrypted message: [0, 0, 1, 1, 0, 0, 0, 0]
+Decryption success: False
+
+[3] HASH-BASED SIGNATURES (Lamport)
+--------------------------------------------------------------------------------
+Message: IoT sensor data: temperature=25.3C
+Signature length: 256 elements
+First signature element: df5d616aa6aa32b7...
+Signature valid: True
+Tampered signature valid: False
+
+[4] QUANTUM-RESISTANT BLOCKCHAIN
+--------------------------------------------------------------------------------
+Block 1 added: Hash=b6affc4a89f2c480...
+Block 2 added: Hash=982c92bfb8c7260c...
+Blockchain valid: True
+Total blocks: 3
+
+[5] SECURE IoT DEVICE COMMUNICATION
+--------------------------------------------------------------------------------
+Device 1 ID: IoT-Device-001
+Device 2 ID: IoT-Device-002
+
+Establishing quantum channel...
+Quantum key established: [0, 0, 0, 0]
+
+Original sensor value: 42
+Encrypted data: [243 240 225  49  39 191   4  15]...
+Data signed: 256 signature elements
+Decrypted value: 247
+Signature verified: True
+
+[6] POST-QUANTUM SECURITY SUMMARY
+--------------------------------------------------------------------------------
+✓ Quantum Key Distribution (BB84): Secure against quantum attacks
+✓ Lattice-based Encryption: Resistant to Shor's algorithm
+✓ Hash-based Signatures: Quantum-resistant authentication
+✓ Blockchain Integration: Post-quantum secure ledger
+✓ IoT Security: End-to-end quantum-safe communication
+
+================================================================================
+DEMONSTRATION COMPLETE
+================================================================================
+PS E:\yogesh> 
