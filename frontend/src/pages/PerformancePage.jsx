@@ -5,8 +5,9 @@ import {
   CartesianGrid, Tooltip, Legend, Cell, LineChart, Line
 } from 'recharts';
 import MetricCard from '../components/MetricCard';
+import { API_BASE_URL } from '../config/api';
 
-const API = 'http://localhost:5000/api';
+const API = API_BASE_URL;
 
 export default function PerformancePage() {
   const [data, setData] = useState(null);

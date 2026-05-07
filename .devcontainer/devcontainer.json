@@ -1,0 +1,39 @@
+{
+  "name": "PQC IoT-Blockchain",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/node:latest": {}
+  },
+  "forwardPorts": [5000, 5173],
+  "portAttributes": {
+    "5000": {
+      "label": "Backend API (Flask)",
+      "onAutoForward": "notify"
+    },
+    "5173": {
+      "label": "Frontend (Vite)",
+      "onAutoForward": "notify"
+    }
+  },
+  "portsAttributes": {
+    "5000": {
+      "label": "Backend API",
+      "onAutoForward": "notify"
+    },
+    "5173": {
+      "label": "Frontend",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "pip install -q -r backend/requirements.txt && cd frontend && npm install -q",
+  "remoteUser": "codespace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-vscode.vscode-node-debug2"
+      ]
+    }
+  }
+}

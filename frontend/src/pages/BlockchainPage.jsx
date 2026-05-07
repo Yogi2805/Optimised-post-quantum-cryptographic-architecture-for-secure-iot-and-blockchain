@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import MetricCard from '../components/MetricCard';
+import { API_BASE_URL } from '../config/api';
 
-const API = 'http://localhost:5000/api';
+const API = API_BASE_URL;
 
 export default function BlockchainPage() {
   const [chain, setChain] = useState([]);

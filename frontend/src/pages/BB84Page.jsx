@@ -5,8 +5,9 @@ import {
   CartesianGrid, Tooltip, BarChart, Bar, Cell, Legend
 } from 'recharts';
 import MetricCard from '../components/MetricCard';
+import { API_BASE_URL } from '../config/api';
 
-const API = 'http://localhost:5000/api';
+const API = API_BASE_URL;
 
 export default function BB84Page() {
   const [loading, setLoading] = useState(false);

@@ -5,8 +5,9 @@ import {
   CartesianGrid, Tooltip, Cell
 } from 'recharts';
 import MetricCard from '../components/MetricCard';
+import { API_BASE_URL } from '../config/api';
 
-const API = 'http://localhost:5000/api';
+const API = API_BASE_URL;
 
 export default function QRNGPage() {
   const [loading, setLoading] = useState(false);
